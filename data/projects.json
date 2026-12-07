@@ -1196,6 +1196,37 @@
         "api",
         "open-source"
       ]
+    },
+    {
+      "name": "ThumbGlance \u2014 YouTube Thumbnail Preview",
+      "slug": "thumbglance-youtube-thumbnail-preview",
+      "website_url": "https://thumbglance.com",
+      "documentation_url": "https://github.com/Ethereal49/thumbglance",
+      "repository_url": "https://github.com/Ethereal49/thumbglance",
+      "creator": "ThumbGlance contributors",
+      "description": "Preview a thumbnail and title in simulated desktop, mobile, search, and Shorts layouts before publishing. The preview helps check framing and small-size readability; it does not predict clicks or reproduce live YouTube layouts. Images are processed in the browser. No account is required. I help maintain ThumbGlance.",
+      "category": [
+        "Media",
+        "Utilities"
+      ],
+      "pricing": "free",
+      "open_source": false,
+      "platforms": [
+        "web"
+      ],
+      "features": [],
+      "status": "Operational",
+      "https_verified": true,
+      "quality_score": 92,
+      "last_verified": "2026-12-07",
+      "source_urls": [
+        "https://thumbglance.com",
+        "https://github.com/Ethereal49/thumbglance"
+      ],
+      "tags": [
+        "media",
+        "utilities"
+      ]
     }
   ]
 }
