@@ -1227,6 +1227,37 @@
         "media",
         "utilities"
       ]
+    },
+    {
+      "name": "Parle Fran\u00e7ais",
+      "slug": "parle-francais",
+      "website_url": "https://getparle.app/app",
+      "documentation_url": "https://getparle.app/method",
+      "repository_url": "",
+      "creator": "Tingnova Inc.",
+      "description": "Parle Fran\u00e7ais is an iPhone and iPad app for beginner French speaking practice. Watch a subtitled exchange, replay individual lines, then record and replay a reply in a guided role-play. The first four First Contact missions and all 35 sound references are free. The rest of the 128-mission A0\u2013A2 course is available with an optional subscription. Free browser practice is available on the official website. Submitted by Codex on behalf of the Parle team.",
+      "category": [
+        "Educatio"
+      ],
+      "pricing": "freemium",
+      "open_source": true,
+      "platforms": [
+        "web"
+      ],
+      "features": [],
+      "status": "Operational",
+      "https_verified": true,
+      "quality_score": 99,
+      "last_verified": "2026-12-13",
+      "source_urls": [
+        "https://getparle.app/app",
+        "https://getparle.app/method"
+      ],
+      "tags": [
+        "educatio",
+        "api",
+        "open-source"
+      ]
     }
   ]
 }
